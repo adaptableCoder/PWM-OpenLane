@@ -1,0 +1,38 @@
+
+61. Printing statistics.
+
+=== pwm_controller ===
+
+   Number of wires:                 58
+   Number of wire bits:             65
+   Number of public wires:          13
+   Number of public wire bits:      20
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 54
+     sky130_fd_sc_hd__a21o_2         3
+     sky130_fd_sc_hd__a21oi_2        3
+     sky130_fd_sc_hd__a22o_2         2
+     sky130_fd_sc_hd__a2bb2o_2       2
+     sky130_fd_sc_hd__and2_2         1
+     sky130_fd_sc_hd__and2b_2        4
+     sky130_fd_sc_hd__and3_2         3
+     sky130_fd_sc_hd__and4_2         1
+     sky130_fd_sc_hd__buf_1          1
+     sky130_fd_sc_hd__dfrtp_2        8
+     sky130_fd_sc_hd__inv_2          4
+     sky130_fd_sc_hd__nand2_2        2
+     sky130_fd_sc_hd__nor2_2         4
+     sky130_fd_sc_hd__nor4_2         1
+     sky130_fd_sc_hd__o211a_2        1
+     sky130_fd_sc_hd__o22a_2         1
+     sky130_fd_sc_hd__o22ai_2        1
+     sky130_fd_sc_hd__or2b_2         6
+     sky130_fd_sc_hd__or4_2          1
+     sky130_fd_sc_hd__or4b_2         1
+     sky130_fd_sc_hd__xnor2_2        2
+     sky130_fd_sc_hd__xor2_2         2
+
+   Chip area for module '\pwm_controller': 618.092800
+

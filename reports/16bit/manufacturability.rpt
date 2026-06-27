@@ -1,0 +1,19 @@
+Design Name: pwm_controller
+Run Directory: /openlane/designs/pwm/runs/RUN_2026.06.08_13.28.26
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/pwm/runs/RUN_2026.06.08_13.28.26/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/pwm/runs/RUN_2026.06.08_13.28.26/logs/signoff/39-pwm_controller.lef.lvs.log
+Number of nets: 167                        |Number of nets: 167                        
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/pwm/runs/RUN_2026.06.08_13.28.26/logs/signoff/41-arc.log
+Pin violations: 0
+Net violations: 0

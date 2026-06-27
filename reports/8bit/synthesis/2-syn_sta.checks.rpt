@@ -1,0 +1,172 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= Typical Corner ===================================
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _91_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.15    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 ^ input external delay
+                  0.14    0.10    2.10 ^ rst_n (in)
+     8    0.03                           rst_n (net)
+                  0.14    0.00    2.10 ^ _91_/RESET_B (sky130_fd_sc_hd__dfrtp_2)
+                                  2.10   data arrival time
+
+                  0.15   10.00   10.00   clock clk (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                         -0.25    9.75   clock uncertainty
+                          0.00    9.75   clock reconvergence pessimism
+                                  9.75 ^ _91_/CLK (sky130_fd_sc_hd__dfrtp_2)
+                          0.22    9.97   library recovery time
+                                  9.97   data required time
+-----------------------------------------------------------------------------
+                                  9.97   data required time
+                                 -2.10   data arrival time
+-----------------------------------------------------------------------------
+                                  7.88   slack (MET)
+
+
+Startpoint: duty_cycle[7] (input port clocked by clk)
+Endpoint: pwm_out (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.15    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 ^ input external delay
+                  0.03    0.02    2.02 ^ duty_cycle[7] (in)
+     2    0.00                           duty_cycle[7] (net)
+                  0.03    0.00    2.02 ^ _46_/A_N (sky130_fd_sc_hd__and2b_2)
+                  0.04    0.21    2.23 v _46_/X (sky130_fd_sc_hd__and2b_2)
+     2    0.00                           _09_ (net)
+                  0.04    0.00    2.23 v _47_/B1 (sky130_fd_sc_hd__a21o_2)
+                  0.04    0.20    2.42 v _47_/X (sky130_fd_sc_hd__a21o_2)
+     2    0.01                           _10_ (net)
+                  0.04    0.00    2.42 v _54_/A (sky130_fd_sc_hd__or4_2)
+                  0.10    0.68    3.10 v _54_/X (sky130_fd_sc_hd__or4_2)
+     1    0.00                           _17_ (net)
+                  0.10    0.00    3.10 v _73_/A1 (sky130_fd_sc_hd__o211a_2)
+                  0.11    0.38    3.48 v _73_/X (sky130_fd_sc_hd__o211a_2)
+     1    0.03                           pwm_out (net)
+                  0.11    0.00    3.48 v pwm_out (out)
+                                  3.48   data arrival time
+
+                  0.15   10.00   10.00   clock clk (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                         -0.25    9.75   clock uncertainty
+                          0.00    9.75   clock reconvergence pessimism
+                         -2.00    7.75   output external delay
+                                  7.75   data required time
+-----------------------------------------------------------------------------
+                                  7.75   data required time
+                                 -3.48   data arrival time
+-----------------------------------------------------------------------------
+                                  4.27   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= Typical Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= Typical Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 65 unannotated drivers.
+ clk
+ duty_cycle[0]
+ duty_cycle[1]
+ duty_cycle[2]
+ duty_cycle[3]
+ duty_cycle[4]
+ duty_cycle[5]
+ duty_cycle[6]
+ duty_cycle[7]
+ en
+ rst_n
+ _45_/Y
+ _46_/X
+ _47_/X
+ _48_/Y
+ _49_/X
+ _50_/Y
+ _51_/Y
+ _52_/Y
+ _53_/X
+ _54_/X
+ _55_/X
+ _56_/X
+ _57_/X
+ _58_/Y
+ _59_/X
+ _60_/X
+ _61_/X
+ _62_/X
+ _63_/X
+ _64_/X
+ _65_/X
+ _66_/X
+ _67_/Y
+ _68_/Y
+ _69_/X
+ _70_/X
+ _71_/Y
+ _72_/X
+ _73_/X
+ _74_/X
+ _75_/X
+ _76_/Y
+ _77_/Y
+ _78_/X
+ _79_/Y
+ _80_/Y
+ _81_/X
+ _82_/X
+ _83_/Y
+ _84_/Y
+ _85_/Y
+ _86_/X
+ _87_/X
+ _88_/X
+ _89_/X
+ _90_/Y
+ _91_/Q
+ _92_/Q
+ _93_/Q
+ _94_/Q
+ _95_/Q
+ _96_/Q
+ _97_/Q
+ _98_/Q
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================

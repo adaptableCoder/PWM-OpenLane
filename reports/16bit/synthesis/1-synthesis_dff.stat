@@ -1,0 +1,25 @@
+
+53. Printing statistics.
+
+=== pwm_controller ===
+
+   Number of wires:                124
+   Number of wire bits:            184
+   Number of public wires:           6
+   Number of public wire bits:      36
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                149
+     $_ANDNOT_                      41
+     $_AND_                          2
+     $_MUX_                         16
+     $_NAND_                         7
+     $_NOR_                          2
+     $_NOT_                          1
+     $_ORNOT_                       19
+     $_OR_                          14
+     $_XNOR_                         9
+     $_XOR_                         22
+     sky130_fd_sc_hd__dfrtp_2       16
+
